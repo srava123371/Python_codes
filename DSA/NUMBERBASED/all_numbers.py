@@ -22,8 +22,7 @@ else:
 '''
 '''binary to integer'''
 n=1010
-s=len(str(n))
-pow=1
+pow=0
 t=0
 while n>0:
     d=n%10
