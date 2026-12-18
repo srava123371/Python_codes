@@ -22,14 +22,15 @@ else:
 '''
 '''binary to integer'''
 n=1010
-pow=0
+power=0
 t=0
 while n>0:
     d=n%10
-    t=t+(2**pow)*d
-    pow=pow+1
+    t=t+(2**power)*d
+    power=power+1
     n=n//10
 print(t)
+
 
 
 
